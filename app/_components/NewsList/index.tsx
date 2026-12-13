@@ -35,7 +35,6 @@ export default function NewsList({ news }: Props) {
                 height={630}
               />
             )}
-
             <dl className={styles.contents}>
               <dt className={styles.title}>{article.title}</dt>
               <dd className={styles.meta}>
